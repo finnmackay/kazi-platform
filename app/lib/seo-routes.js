@@ -105,7 +105,7 @@ export const SEO_ROUTES = [
     group: "Main pages",
     title: "Blank Apparel Collection — 30 Styles",
     description:
-      "Thirty wholesale blank styles - tees, long sleeves, tanks, hoodies, jackets, jeans and sweatpants - with spec sheets and size charts. Made to order from 100 units.",
+      "Thirty wholesale blank styles: tees, tanks, long sleeves, hoodies, jackets, jeans and sweatpants. Spec sheets and size charts, made to order from 100 units.",
     changeFrequency: "weekly",
     priority: 0.8,
   },
