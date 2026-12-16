@@ -80,6 +80,16 @@ export const SEO_ROUTES = [
     priority: 0.8,
   },
   {
+    path: "/quiz",
+    label: "Merch quiz",
+    group: "Main pages",
+    title: "Merch Quiz: Is Kazi Right for Your Next Run?",
+    description:
+      "Four quick questions about your merch, quantity and timing. Runs start at 100 pieces per style, made to order in Kathmandu with your own labels.",
+    changeFrequency: "monthly",
+    priority: 0.5,
+  },
+  {
     path: "/video-editing",
     label: "Video editing",
     group: "Main pages",
