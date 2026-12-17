@@ -424,3 +424,6 @@ enabled = true
 
 [functions.quiz-optimizer]
 verify_jwt = false
+
+[functions.letters]
+verify_jwt = false
